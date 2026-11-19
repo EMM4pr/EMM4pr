@@ -1,11 +1,11 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6600,100:0072c6&height=180&section=header&text=Hi%2C%20I'm%20Emma%20%F0%9F%91%8B&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Data%20%C2%B7%20Automation%20%C2%B7%20Process%20Optimization&descAlignY=60&descSize=16" alt="Hi, I'm Emma" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6600,100:0072c6&height=180&section=header&text=Hi%2C%20I'm%20Emma%20%F0%9F%91%8B&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Industrial%20Software%20%C2%B7%20Ignition%20SCADA%20%C2%B7%20Data&descAlignY=60&descSize=16" alt="Hi, I'm Emma" width="100%"/>
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=FF6600&center=true&vCenter=true&width=520&lines=Project+Coordinator+%40+Tesla+%E2%9A%A1;Turning+messy+data+into+clear+decisions;Automating+the+boring+stuff;Dashboards%2C+pipelines+%26+KPIs" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=FF6600&center=true&vCenter=true&width=520&lines=Software+Developer+%40+Tesla+%E2%9A%A1;Building+on+Ignition+SCADA;Java+%C2%B7+Python+%C2%B7+SQL;From+operations+to+software" alt="Typing intro"/>
   </a>
 </p>
 
@@ -18,43 +18,32 @@
 
 ### 👩‍💻 About me
 
-I sit where **operations meet data**. As a Project Coordinator at Tesla, I spend my days making work run smoother: pulling data out of systems, shaping it into dashboards people actually use, and automating the repetitive bits so teams can focus on what matters.
+I'm a **software developer at Tesla**, building industrial applications on **Ignition SCADA** with **Java, Python and SQL**. I started out on the operations team, coordinating projects and building dashboards and automations for the people on the floor. That's what got me into code, and I moved to the software team to build those tools full-time.
 
-- 🔭 Building **dashboards, KPI tracking and automation tools**
-- 🧹 Turning raw, scattered data into **one clear source of truth**
-- 🤖 Exploring how **AI & machine learning** can make everyday processes more efficient
-- 🌱 Currently leveling up in **data engineering & AI-powered analytics**
-- 💬 Ask me about **SQL, Power BI, process optimization** or Rails side projects
-
----
-
-### 🔄 How I work with data
-
-```mermaid
-flowchart LR
-    A[(Raw data<br/>MySQL · ClickHouse)] --> B[Clean & transform<br/>SQL · Python]
-    B --> C[Visualize<br/>Power BI dashboards]
-    C --> D{Insights &<br/>KPIs}
-    D --> E[Automate<br/>Teams · Confluence]
-    E -. feedback .-> A
-
-    style A fill:#0072c6,stroke:#0072c6,color:#fff
-    style B fill:#3b8ed0,stroke:#3b8ed0,color:#fff
-    style C fill:#ff8c33,stroke:#ff8c33,color:#fff
-    style D fill:#ff6600,stroke:#ff6600,color:#fff
-    style E fill:#2e7d32,stroke:#2e7d32,color:#fff
-```
+- 🏭 Developing **Ignition SCADA** applications that connect machines, data and people
+- ☕ Writing **Java & Python** for scripting, modules and integrations
+- 🗄️ Designing **SQL** queries and data models behind production systems
+- 📊 Still a data nerd at heart: **dashboards, KPIs and automation**
+- 💬 Ask me about **Ignition, industrial software**, or switching from operations to software
 
 ---
 
 ### 🧰 Tech stack
 
+**Industrial software**
+
+<p>
+  <img src="https://img.shields.io/badge/Ignition%20SCADA-F26522?style=flat-square&logoColor=white" alt="Ignition SCADA"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL"/>
+</p>
+
 **Data & analytics**
 
 <p>
-  <img src="https://img.shields.io/badge/SQL-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
   <img src="https://img.shields.io/badge/ClickHouse-FFCC01?style=flat-square&logo=clickhouse&logoColor=black" alt="ClickHouse"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logoColor=black" alt="Power BI"/>
 </p>
 
@@ -86,7 +75,7 @@ flowchart LR
 ---
 
 <p align="center">
-  <i>Always happy to talk about data, automation or making processes less painful — feel free to reach out!</i>
+  <i>Always happy to talk about industrial software, SCADA or data — feel free to reach out!</i>
 </p>
 
 <p align="center">
