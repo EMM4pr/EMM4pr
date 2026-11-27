@@ -21,7 +21,3 @@ fuel:       ☕ + loud music
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,python,mysql,git,rails,figma&theme=dark" alt="Java, Python, MySQL, Git, Rails, Figma"/>
 </p>
-
-<p align="center">
-  <a href="https://emm4pr.github.io"><img src="https://img.shields.io/badge/the_serious_version_→-695ac7?style=for-the-badge" alt="the serious version: CV website"/></a>
-</p>
