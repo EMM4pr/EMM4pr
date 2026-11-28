@@ -4,7 +4,7 @@
 
 ```text
         ___
-       [o_o]   < beep. emma is teaching me Java again.
+       [o_o]   < 41.2 s cycle time. she wants 41.
       /|___|\
        |   |        ~ robots ⇄ PLCs ⇄ Ignition ⇄ coffee ~
       _|___|_
